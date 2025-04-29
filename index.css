@@ -1,0 +1,371 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: "Bai Jamjuree",
+    sans-serif;
+  background-color: whitesmoke;
+}
+header{
+  background-image: url("./images/bg-header-desktop.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+}
+.header__logo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 4.5rem;
+  padding-bottom: 2rem;
+}
+.header__logo img{
+  max-width: 100%;
+  height: auto;
+}
+.hero-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 6rem;
+  margin-top: 1.8rem;
+}
+.hero-section h1{
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+  font-size: 2rem;
+  color: hsl(210, 10%, 33%);
+}
+.hero-section p{
+  margin-bottom: 1.3rem;
+  color: hsl(210, 10%, 33%);
+  font-weight: 500;
+  width: 480px;
+  text-align: center;
+}
+.hero-buttons{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+button{
+  padding: 0.5rem 1.5rem;
+  border: none;
+  color: white;
+  border-radius: 15px;
+  font-weight: 500;
+  font-style: normal;
+}
+.btn-primary{
+  background-color: hsl(233, 100%, 69%);
+  box-shadow: 5px 19px 15px -17px rgba(97, 115, 255, 0.75);
+}
+.btn-secondary{
+  background-color: hsl(171, 66%, 44%);
+  box-shadow: -9px 13px 15px -13px rgba(38, 186, 164, 0.75);
+}
+.intro{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.intro h2{
+  margin-bottom: 1.3rem;
+  font-weight: 600;
+  color: hsl(210, 10%, 33%);
+}
+.intro p{
+  width: 630px;
+  text-align: center;
+  line-height: 1.5;
+  color: hsl(201, 11%, 66%);
+  font-weight: 500;
+}
+.features-section{
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 4rem 0.4rem;
+}
+.features-section__image{
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.features-section__image img{
+  width:  100%;
+  transform: translate(-50px);
+  
+}
+.features-section__content{
+  flex: 1 1 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+article p{
+  color: hsl(201, 11%, 66%);
+  font-weight: 400;
+  width: 300px;
+  line-height: 1.5;
+}
+article h3{
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.access{
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.access h2{
+  margin-bottom: 1.3rem;
+  font-weight: 600;
+  color: hsl(210, 10%, 33%);
+}
+.access p{
+  width: 600px;
+  color: hsl(201, 11%, 66%);
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 6rem;
+}
+.workflow-char{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+.workflow-char h2{
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: hsl(210, 10%, 33%);
+}
+.workflow-char p{
+  text-align: center;
+  color: hsl(201, 11%, 66%);
+  font-weight: 400;
+}
+.workflow-char__content{
+  display: flex;
+  margin-top: 2rem;
+  justify-content: center;
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+.workflow-char__content--item{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  flex: 1 1 30%;
+}
+.workflow-char__content--item p{
+  color: hsl(201, 11%, 66%);
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.5;
+  width: 300px;
+}
+.companies{
+  margin-top: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  margin-bottom: 6rem;
+}
+.download-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 4rem;
+}
+.download-section h2{
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: hsl(210, 10%, 33%);
+}
+.download-section p{
+  text-align: center;
+  width: 600px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+.download-buttons{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+footer{
+  background-color: hsl(201, 11%, 66%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  padding-top: 2rem;
+  padding-left: 4rem;
+  padding-right: 4rem;
+  padding-bottom: 2rem;
+}
+.footer__logo{
+  flex: 1;
+}
+.footer__logo img{
+  width: 50px;
+  height: 50px;
+  max-width: 100%;
+}
+.footer__links{
+  flex: 2;
+}
+.footer__socials{
+  flex: 1;
+  display: flex;
+  gap: 1.8rem;
+  align-items: center;
+}
+.footer__links ul{
+  list-style-type: none;
+  display: flex;
+  gap: 4rem;
+}
+.footer__links li a{
+  text-decoration: none;
+  color: hsl(210, 10%, 33%);
+}
+
+@media(max-width : 768px){
+  header{
+    background-image: url("./images/bg-header-mobile.png");
+    background-position: top;
+    background-size: cover;
+  }
+  .header__logo{
+    padding-top: 3.5rem;
+    padding-bottom: 1.5rem;
+  }
+  main{
+    padding: 1rem 2rem;
+  }
+  .hero-section{
+    margin-top: 1rem;
+  }
+  .hero-buttons{
+    flex-direction: column;
+  }
+  .hero-section h1{
+    text-align: center;
+  }
+  .hero-section p{
+    text-align: center;
+    width: 100%;
+  }
+  .intro h2,
+  .intro p{
+    text-align: center;
+  }
+  .intro p{
+    width: 100%;
+  }
+  .features-section{
+    flex-direction: column;
+  }
+  .features-section__image{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .features-section__image img{
+    width: 100%;
+    transform: translate(0px);
+  }
+  .features-section__content article{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  article p{
+    width: 100%;
+    text-align: center;
+  }
+  .access h2,
+  .access p{
+    text-align: center;
+  }
+  .access{
+    margin-bottom: 2rem;
+  }
+  .access p{
+    width: 100%;
+  }
+  .access__image{
+    width: 100%;
+  
+  }
+  .wk-heading ,
+  .wk-title{
+    text-align: center;
+  }
+  .wk-title{
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+    .workflow-char__content{
+      flex-direction: column;
+    }
+  .workflow-char__content--item{
+    margin-bottom: 2rem;
+  }
+  .companies{
+    flex-direction: column;
+    align-items: center;
+  }
+  .download-section h2,
+  .download-section p{
+    text-align: center;
+  }
+  .download-section p{
+    width: 100%;
+  }
+  .download-buttons{
+    flex-direction: column;
+  }
+  button{
+    width: 100%;
+  }
+  footer{
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 2rem;
+  }
+  .footer__links ul{
+    flex-direction: column;
+    gap: 0;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+  }
+  .footer__links li{
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+
+  
+}
+
