@@ -1,3 +1,8 @@
+:root {
+  --color-dark-gray-blue: hsl(210, 10%, 33%);
+  --color-gray-blue: hsl(201, 11%, 66%);
+}
+
 *{
   box-sizing: border-box;
   margin: 0;
@@ -37,11 +42,11 @@ header{
   margin-bottom: 0.8rem;
   font-weight: 700;
   font-size: 2rem;
-  color: hsl(210, 10%, 33%);
+  color: var(--color-dark-gray-blue);
 }
 .hero-section p{
   margin-bottom: 1.3rem;
-  color: hsl(210, 10%, 33%);
+  color: var(--color-dark-gray-blue);
   font-weight: 500;
   width: 480px;
   text-align: center;
@@ -76,13 +81,13 @@ button{
 .intro h2{
   margin-bottom: 1.3rem;
   font-weight: 600;
-  color: hsl(210, 10%, 33%);
+  color: var(--color-dark-gray-blue);
 }
 .intro p{
   width: 630px;
   text-align: center;
   line-height: 1.5;
-  color: hsl(201, 11%, 66%);
+  color: var(--color-gray-blue);
   font-weight: 500;
 }
 .features-section{
@@ -111,7 +116,7 @@ button{
   gap: 2rem;
 }
 article p{
-  color: hsl(201, 11%, 66%);
+  color: var(--color-gray-blue);
   font-weight: 400;
   width: 300px;
   line-height: 1.5;
@@ -130,11 +135,11 @@ article h3{
 .access h2{
   margin-bottom: 1.3rem;
   font-weight: 600;
-  color: hsl(210, 10%, 33%);
+  color: var(--color-dark-gray-blue);
 }
 .access p{
   width: 600px;
-  color: hsl(201, 11%, 66%);
+  color: var(--color-gray-blue);
   text-align: center;
   line-height: 1.5;
   margin-bottom: 6rem;
@@ -149,11 +154,11 @@ article h3{
 .workflow-char h2{
   margin-bottom: 1rem;
   font-weight: 600;
-  color: hsl(210, 10%, 33%);
+  color: var(--color-dark-gray-blue);
 }
 .workflow-char p{
   text-align: center;
-  color: hsl(201, 11%, 66%);
+  color: var(--color-gray-blue);
   font-weight: 400;
 }
 .workflow-char__content{
@@ -172,7 +177,7 @@ article h3{
   flex: 1 1 30%;
 }
 .workflow-char__content--item p{
-  color: hsl(201, 11%, 66%);
+  color: var(--color-gray-blue);
   font-weight: 400;
   text-align: center;
   line-height: 1.5;
@@ -196,7 +201,7 @@ article h3{
 .download-section h2{
   margin-bottom: 1rem;
   font-weight: 600;
-  color: hsl(210, 10%, 33%);
+  color: var(--color-dark-gray-blue);
 }
 .download-section p{
   text-align: center;
@@ -211,7 +216,7 @@ article h3{
   gap: 1rem;
 }
 footer{
-  background-color: hsl(201, 11%, 66%);
+  background-color: var(--color-gray-blue);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -245,7 +250,7 @@ footer{
 }
 .footer__links li a{
   text-decoration: none;
-  color: hsl(210, 10%, 33%);
+  color: var(--color-dark-gray-blue);
 }
 
 @media(max-width : 768px){
